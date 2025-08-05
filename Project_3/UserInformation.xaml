@@ -1,0 +1,55 @@
+﻿<UserControl x:Class="Project_3.UserInformation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Project_3"
+        mc:Ignorable="d"
+        Height="450" Width="800">
+    <Grid>
+        <StackPanel HorizontalAlignment="Left" Margin="42,0,0,0">
+            <Label Content="User Information" FontSize="30" Margin="5,15,0,15" FontWeight="Bold"/>
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="User ID:" Width="100"/>
+                <TextBlock x:Name="txtUserId" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Full Name:" Width="100"/>
+                <TextBox x:Name="txtFullName" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="User Name:" Width="100"/>
+                <TextBox x:Name="txtUserName" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Password:" Width="100"/>
+                <TextBox x:Name="txtPassword" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Address:" Width="100"/>
+                <TextBox x:Name="txtAddress" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Gender:" Width="100"/>
+                <StackPanel Orientation="Horizontal">
+                    <RadioButton Name="rbMale" Content="Male" GroupName="Gender"/>
+                    <RadioButton Name="rbFemale" Content="Female" GroupName="Gender"/>
+                </StackPanel>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Email:" Width="100"/>
+                <TextBox x:Name="txtEmail" Width="200"/>
+            </StackPanel>
+
+            <WrapPanel HorizontalAlignment="Center">
+                <Button x:Name="btnSave" Content="Save" Margin="5" Width="80" Click="btnSave_Click"/>
+            </WrapPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>
